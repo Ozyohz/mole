@@ -1,0 +1,12 @@
+[package]
+name = "mole-tui"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+mole-core = { path = "../mole-core" }
+anyhow.workspace = true
+ratatui.workspace = true
+crossterm.workspace = true

@@ -1,0 +1,19 @@
+[package]
+name = "mole"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "mole"
+path = "src/main.rs"
+
+[dependencies]
+mole-core = { path = "../mole-core" }
+mole-tui = { path = "../mole-tui" }
+clap.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+tracing-appender = "0.2"
